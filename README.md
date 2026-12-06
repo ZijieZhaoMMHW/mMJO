@@ -47,6 +47,5 @@ base=time<datetime(2011,1,1); % time is a daily datetime vector in this example
 | [rmm_align](rmm_align.m) | Align a local pair to reference axes on calibration days |
 | [rmm_phase](rmm_phase.m) | Calculate amplitude and phase on oriented axes |
 
-The changes to the [original code](https://github.com/ZijieZhaoMMHW/mMJO/tree/4ecf1561aee2c3bd55c94c4ce9b134f1830ab395) are summarized in the [review](REVIEW.md).
 
 Please let me know if you use this toolbox.
